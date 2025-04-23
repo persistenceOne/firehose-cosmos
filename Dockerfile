@@ -14,6 +14,7 @@ RUN rm /etc/localtime && ln -snf /usr/share/zoneinfo/America/Montreal /etc/local
 
 ADD /fireinjective/fireinjective /app/fireinjective
 ADD /firemantra/firemantra /app/firemantra
+ADD /firebabylon/firebabylon /app/firebabylon
 
 ENV PATH "$PATH:/app"
 
